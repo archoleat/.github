@@ -1,3 +1,8 @@
 {
-  "exclude": ["config.yml", "CONTRIBUTING.md", "README.md", "patches/"]
+  "exclude": [
+    "bun.lock",
+    "config.yml",
+    "CONTRIBUTING.md",
+    "README.md"
+  ]
 }
