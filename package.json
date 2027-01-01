@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@archoleat/commitlint-define-config": "^1.1.1",
+    "@archoleat/commitlint-define-config": "^1.1.7",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21.3.0",
