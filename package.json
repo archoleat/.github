@@ -3,7 +3,7 @@
     "@archoleat/commitlint-define-config": "^1.1.7",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@commitlint/types": "^21.2.0",
+    "@commitlint/types": "^21.3.0",
     "editorconfig-checker": "^7.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
